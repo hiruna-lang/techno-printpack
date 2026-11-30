@@ -4,6 +4,26 @@
   "group": "Techno Group",
   "overview": "Techno Industries is an ISO-certified manufacturer specializing in value-added corrugated packaging for local and international markets. Part of Techno Group, the company combines technical expertise, manufacturing technology and food-grade certified materials to produce packaging with durability, structural integrity and product presentation in mind.",
   "vision": "To be the region’s most trusted innovator in value-added corrugated packaging, delivering safe, durable, and sustainable solutions that strengthen brands and protect products.",
+  "mission": "To deliver value-added corrugated packaging that protects products and presents brands, combining technical expertise, suitable materials and manufacturing technology with strict quality control and attentive customer service.",
+  "core_values": [
+    {"name":"Quality","icon":"shield-check","description":"Material suitability, structural integrity and consistent product presentation, supported by strict quality control."},
+    {"name":"Innovation","icon":"lightbulb","description":"Technical expertise and manufacturing technology applied to packaging structures, printing and finishing, with continuous improvement at the heart of our work."},
+    {"name":"Customer Service","icon":"messages-square","description":"Packaging requirements considered around each product, its intended use and the needs of the business behind it."}
+  ],
+  "services": [
+    {"id":"corrugated","name":"Corrugated Boards & Boxes","icon":"package","description":"Value-added cartons, standard boards and boxes, with flute and board options for different packaging requirements.","source_pages":[7,8,9,10]},
+    {"id":"structural","name":"Custom Structural Packaging","icon":"layers","description":"Die-cut, self-locking, partitioned, handle and display formats shaped around your product.","source_pages":[10,13]},
+    {"id":"print","name":"Packaging Printing","icon":"printer","description":"Flexographic printing in 1–4 colours, offset printing, line printing and multi-colour retail printing.","source_pages":[12]},
+    {"id":"finish","name":"Surface & Structural Finishing","icon":"sparkles","description":"OP varnish, UV and UV matte lamination, with perforations, ventilation and reinforced edges and corners.","source_pages":[13]},
+    {"id":"specialty","name":"Specialty Packaging","icon":"gift","description":"Handmade, recycled, gift and wooden box options for packing and presentation requirements.","source_pages":[7]},
+    {"id":"pvc","name":"Clear PVC Packaging","icon":"box","description":"Transparent, foldable and die-cut PVC boxes, sleeves, wraps and gift formats.","source_pages":[11]}
+  ],
+  "content_provenance": {
+    "vision":"Exact company vision from Technopack 2.pdf, page 3; spelling and punctuation normalized.",
+    "mission":"Editorial mission drafted for the client's requested website structure, based on the company overview, focus and commitments on page 2. Not a quotation or a separately supplied corporate policy.",
+    "core_values":"Editorial descriptions of Quality, Innovation and Customer Service, the three company focus areas on page 2. Sustainability, continuous improvement and strict quality control remain the source-backed commitments.",
+    "services":"Editorial service groups drawn from the documented product range, materials, structures, printing and finishing on pages 7–13. No additional service or manufacturing claim is implied."
+  },
   "focus": ["Quality", "Innovation", "Customer service"],
   "commitments": ["Continuous improvement", "Sustainability", "Strict quality control"],
   "companies": ["Techno Industries", "Grand Techno", "Green Techno Farm"],
@@ -41,5 +61,18 @@
   "surface_finishes": ["OP Varnish","UV Lamination","UV Matte Lamination"],
   "structural_finishes": ["Die-Cutting","Perforations","Ventilation Holes","Reinforced Edges & Corners"],
   "certification": {"statement":"ISO-certified manufacturer using food-grade certified materials","standard_shown":"ISO 9001:2015","source_pages":[1,2]},
-  "contact": {"address":"227/1, Ghanarathana Mw, Raigama, Bandaragama, Sri Lanka.","telephone":"+94 38 225 7170","mobile":"+94 777 777 648","emails":["sampath@technoind.biz","gayani@technoind.biz","info@technoind.biz"],"whatsapp_confirmed":false,"hours_confirmed":false}
+  "contact": {"address":"227/1, Ghanarathana Mw, Raigama, Bandaragama, Sri Lanka.","telephone":"+94 38 225 7170","mobile":"+94 777 777 648","emails":["sampath@technoind.biz","gayani@technoind.biz","info@technoind.biz"],"whatsapp_confirmed":false,"hours_confirmed":false,
+    "map": {
+      "listing_name": "Techno Industries Ltd",
+      "listing_address": "227/1 Ghanarathana Mawatha",
+      "cid": "13770057750204548157",
+      "latitude": 6.7114041,
+      "longitude": 80.0157174,
+      "url": "https://www.google.com/maps?cid=13770057750204548157",
+      "directions_url": "https://www.google.com/maps/dir/?api=1&destination=6.7114041%2C80.0157174",
+      "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.477722553138!2d80.0157174!3d6.711404099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae24b00208df5db%3A0xbf191291218e843d!2sTechno%20Industries%20Ltd!5e0!3m2!1sen!2slk!4v1796027479563!5m2!1sen!2slk",
+      "verified_on": "2026-11-30",
+      "verification": "Google Maps listing matches technoprintpack.com, 0382 257 170 and 227/1 Ghanarathana Mawatha. Embed copied from Google's Embed a map dialog; coordinates are the listing pin, not an address geocode."
+    }
+  }
 }

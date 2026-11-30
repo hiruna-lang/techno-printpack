@@ -1,0 +1,22 @@
+<section class="enquiry-page-hero" aria-labelledby="enquiry-title">
+  <img class="enquiry-hero-photo" src="assets/media/factory-111A1589-1600.webp" srcset="assets/media/factory-111A1589-640.webp 640w, assets/media/factory-111A1589-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
+  <div class="container"><p class="eyebrow">SEND AN ENQUIRY</p><h1 id="enquiry-title">How can we help?</h1><p>Send your question or packaging requirements to our team.</p><nav class="enquiry-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Enquiry</span></nav></div>
+</section>
+<section class="basic-enquiry-section" aria-labelledby="enquiry-form-title">
+  <div class="container basic-enquiry-layout">
+    <aside class="enquiry-contact-panel" aria-labelledby="enquiry-contact-title"><p class="eyebrow">CONTACT TECHNO INDUSTRIES</p><h2 id="enquiry-contact-title">Speak to our team.</h2><p>Call or email us directly, or leave your details in the form.</p>{{CONTACT_LIST}}<a class="contact-directions" href="contact.html">View contact and location details</a></aside>
+    <div class="basic-enquiry-card"><h2 id="enquiry-form-title">Make an enquiry</h2><p class="enquiry-form-intro">Fields marked * are required.</p>
+      <form id="enquiry-form" class="basic-enquiry-form" action="mailto:info@technoind.biz" method="post" enctype="text/plain">
+        <div class="simple-enquiry-fields">
+          <div class="simple-enquiry-field"><label for="enquiry-name">Your name <span aria-hidden="true">*</span></label><input id="enquiry-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="enquiry-name-error"><span class="enquiry-field-error" id="enquiry-name-error"></span></div>
+          <div class="simple-enquiry-field"><label for="enquiry-email">Email address <span aria-hidden="true">*</span></label><input id="enquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="enquiry-email-error"><span class="enquiry-field-error" id="enquiry-email-error"></span></div>
+          <div class="simple-enquiry-field full"><label for="enquiry-phone">Contact number <span class="optional-label">(optional)</span></label><input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="24" aria-describedby="enquiry-phone-error"><span class="enquiry-field-error" id="enquiry-phone-error"></span></div>
+          <div class="simple-enquiry-field full"><label for="enquiry-message">Your message <span aria-hidden="true">*</span></label><textarea id="enquiry-message" name="message" rows="5" maxlength="2000" required aria-describedby="enquiry-message-error"></textarea><span class="enquiry-field-error" id="enquiry-message-error"></span></div>
+        </div>
+        <div class="simple-enquiry-actions"><button class="button enquiry-primary" type="submit"><i data-lucide="mail" aria-hidden="true"></i>Email Enquiry</button><button class="button enquiry-whatsapp" type="button" id="enquiry-whatsapp" hidden><i data-lucide="message-circle" aria-hidden="true"></i>WhatsApp</button></div>
+        <p class="enquiry-send-note" id="enquiry-send-note">Review and send your enquiry in your email app or WhatsApp.</p><p id="enquiry-status" class="enquiry-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <noscript><p class="enquiry-send-note">Please <a href="mailto:info@technoind.biz">email info@technoind.biz</a> or call our team to make an enquiry.</p></noscript>
+      </form>
+    </div>
+  </div>
+</section>

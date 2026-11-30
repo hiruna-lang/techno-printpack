@@ -1,0 +1,42 @@
+/* Photography treatment applies only to the mapped packaging images.
+   Product collections stay fully visible; editorial scenes fill existing frames. */
+img.site-image {
+  display: block;
+  width: 100%;
+  object-position: center;
+}
+
+.corp-solution-photo:has(.site-image--product),
+.capability-card-photo:has(.site-image--product) {
+  background: #fff;
+}
+
+.corp-solution-photo img.site-image--product,
+.capability-card-photo img.site-image--product {
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+
+.capability-card:first-child .capability-card-photo img.site-image--process {
+  object-position: center;
+}
+
+.about-detail-photo img.site-image--detail,
+.quality-photo-frame img.site-image--editorial {
+  object-position: center;
+}
+
+.catalogue-hero-photo img.site-image,
+.capability-cta-photo img.site-image {
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  /* This is a full-bleed background, not the small inset photo in the collage. */
+  .page-about .about-approach-photo img.site-image--hero {
+    height: 100% !important;
+    object-fit: cover;
+  }
+}

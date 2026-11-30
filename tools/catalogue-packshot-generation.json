@@ -1,0 +1,257 @@
+{
+  "mode": "Built-in image_gen__imagegen",
+  "request": "Replace all ten catalogue image areas with realistic product-specific illustrative packshots. Preserve products, source facts, filtering and enquiry destinations.",
+  "generatedImagesAreIllustrative": true,
+  "items": [
+    {
+      "key": "value-added-corrugated",
+      "name": "Value-Added Corrugated Boxes",
+      "subject": "One premium printed corrugated retail shipping carton with its folding flaps neatly closed, and one slightly smaller matching carton beside it. Real B/E-flute corrugated cardboard visible at a small clean die-cut carry opening. High-quality navy blue and muted amber geometric printed bands on natural kraft and ivory board, precisely aligned over the folds. Use elegant abstract graphics only, with NO text, brand or logo. These are structural corrugated cartons, not rigid gift boxes. Tangible board thickness and natural ink-on-paper finish.",
+      "index": 1,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: One premium printed corrugated retail shipping carton with its folding flaps neatly closed, and one slightly smaller matching carton beside it. Real B/E-flute corrugated cardboard visible at a small clean die-cut carry opening. High-quality navy blue and muted amber geometric printed bands on natural kraft and ivory board, precisely aligned over the folds. Use elegant abstract graphics only, with NO text, brand or logo. These are structural corrugated cartons, not rigid gift boxes. Tangible board thickness and natural ink-on-paper finish.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-87bf5aed-1caa-4f18-a077-337fd3f2f605.png",
+      "selectedMaster": "assets/media/catalogue/value-added-corrugated-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/value-added-corrugated-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 12218
+        },
+        {
+          "path": "assets/media/catalogue/value-added-corrugated-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 42628
+        }
+      ]
+    },
+    {
+      "key": "handmade-boxes",
+      "name": "Handmade Boxes",
+      "subject": "An artisanal hand-assembled rigid paperboard presentation box in warm uncoated ivory cotton paper, with its shallow lift-off lid resting flat on the tabletop to the rear-right. One open rectangular tray shows carefully wrapped corners, a visible handmade paper grain and a clean natural kraft interior. Beside it one small closed matching box. Understated craftsmanship, no ribbon, no window, no metal hardware, no branding. This must visibly look hand-wrapped and carefully assembled, not a corrugated shipping mailer.",
+      "index": 2,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: An artisanal hand-assembled rigid paperboard presentation box in warm uncoated ivory cotton paper, with its shallow lift-off lid resting flat on the tabletop to the rear-right. One open rectangular tray shows carefully wrapped corners, a visible handmade paper grain and a clean natural kraft interior. Beside it one small closed matching box. Understated craftsmanship, no ribbon, no window, no metal hardware, no branding. This must visibly look hand-wrapped and carefully assembled, not a corrugated shipping mailer.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-f6eed3fa-e1c9-447c-a192-e380af75fcbb.png",
+      "selectedMaster": "assets/media/catalogue/handmade-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/handmade-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 8258
+        },
+        {
+          "path": "assets/media/catalogue/handmade-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 32146
+        }
+      ]
+    },
+    {
+      "key": "standard-corrugated",
+      "name": "Standard Corrugated Boards & Boxes",
+      "subject": "A plain natural-brown regular slotted corrugated shipping carton, open with its four attached flaps, next to a short neatly aligned stack of flat corrugated board sheets. Show clean exposed wavy flutes on the front edges of the board stack, realistic double-face kraft texture, accurate rectangular folds. One folded-flat carton lies under the stack. No print, branding, contents or tape. A practical product photograph of standard boards and cartons, not a warehouse scene.",
+      "index": 3,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A plain natural-brown regular slotted corrugated shipping carton, open with its four attached flaps, next to a short neatly aligned stack of flat corrugated board sheets. Show clean exposed wavy flutes on the front edges of the board stack, realistic double-face kraft texture, accurate rectangular folds. One folded-flat carton lies under the stack. No print, branding, contents or tape. A practical product photograph of standard boards and cartons, not a warehouse scene.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-738dc414-6ace-4b46-932f-aeea156d9325.png",
+      "selectedMaster": "assets/media/catalogue/standard-corrugated-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/standard-corrugated-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 16994
+        },
+        {
+          "path": "assets/media/catalogue/standard-corrugated-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 63474
+        }
+      ]
+    },
+    {
+      "key": "die-cut-boxes",
+      "name": "Die-Cut Corrugated Boxes",
+      "subject": "A natural-kraft self-locking die-cut corrugated mailer box fully assembled and open, with its hinged lid attached and leaning back. Clearly show precision-cut front locking tabs, interlocking side flaps, neat rounded finger notch and exposed fine corrugation at the edges. A second smaller closed mailer beside it demonstrates the locked shape. No printed graphics or contents. Clearly distinct from a four-flap shipping carton and from a thick rigid gift box.",
+      "index": 4,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A natural-kraft self-locking die-cut corrugated mailer box fully assembled and open, with its hinged lid attached and leaning back. Clearly show precision-cut front locking tabs, interlocking side flaps, neat rounded finger notch and exposed fine corrugation at the edges. A second smaller closed mailer beside it demonstrates the locked shape. No printed graphics or contents. Clearly distinct from a four-flap shipping carton and from a thick rigid gift box.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-b476f2fc-791d-4a7b-9325-e0cfa2b04262.png",
+      "selectedMaster": "assets/media/catalogue/die-cut-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/die-cut-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 8974
+        },
+        {
+          "path": "assets/media/catalogue/die-cut-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 36576
+        }
+      ]
+    },
+    {
+      "key": "produce-packaging",
+      "name": "Food-Grade Produce Packaging",
+      "subject": "A shallow natural-kraft corrugated produce tray with carefully die-cut side ventilation holes and handholds, holding a modest orderly layer of ripe mangoes and green/yellow citrus fruit. Show the tray structure, visible front and side walls, clean interior and uncoated cardboard. Very restrained dark-green leaf line art printed on the tray's front with no words, badges or logos. Keep produce clean and natural, a few fruit only; the packaging is the main subject. All fruit sit inside the tray, none floating.",
+      "index": 5,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A shallow natural-kraft corrugated produce tray with carefully die-cut side ventilation holes and handholds, holding a modest orderly layer of ripe mangoes and green/yellow citrus fruit. Show the tray structure, visible front and side walls, clean interior and uncoated cardboard. Very restrained dark-green leaf line art printed on the tray's front with no words, badges or logos. Keep produce clean and natural, a few fruit only; the packaging is the main subject. All fruit sit inside the tray, none floating.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-602a51de-2b72-4e88-8be8-a814503d63af.png",
+      "selectedMaster": "assets/media/catalogue/produce-packaging-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/produce-packaging-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 16616
+        },
+        {
+          "path": "assets/media/catalogue/produce-packaging-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 65452
+        }
+      ]
+    },
+    {
+      "key": "industrial-packaging",
+      "name": "Industrial Packaging",
+      "subject": "A heavy-duty double-wall kraft corrugated carton with one side and top open, revealing thick fitted corrugated partitions and protective corner blocks around one small clean unbranded metal machine component. Beside it sits one closed industrial carton secured with two narrow dark strapping bands. Thick layered board, realistic reinforced corners, strong clean construction. Clearly a protective industrial packaging product packshot, no wooden pallet, no forklift, no warehouse, no printed labels or certifications.",
+      "index": 6,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A heavy-duty double-wall kraft corrugated carton with one side and top open, revealing thick fitted corrugated partitions and protective corner blocks around one small clean unbranded metal machine component. Beside it sits one closed industrial carton secured with two narrow dark strapping bands. Thick layered board, realistic reinforced corners, strong clean construction. Clearly a protective industrial packaging product packshot, no wooden pallet, no forklift, no warehouse, no printed labels or certifications.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-3cc5e3e1-d5b4-4c0f-8434-d53b74e5b70a.png",
+      "selectedMaster": "assets/media/catalogue/industrial-packaging-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/industrial-packaging-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 15674
+        },
+        {
+          "path": "assets/media/catalogue/industrial-packaging-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 58260
+        }
+      ]
+    },
+    {
+      "key": "recycled-boxes",
+      "name": "Recycled Boxes",
+      "subject": "Two plain recycled-fibre-style corrugated kraft cartons: a medium open regular slotted carton and one smaller closed carton beside it. Natural muted grey-brown paper, visibly flecked unbleached fibres and small paper inclusions, clean professional manufacturing, slightly varied natural tone. Clear corrugated edges, no tears, no dirt, no distressed look. No recycling symbol, green badges, environmental claims, text or branding. This is an illustrative recycled packaging product example.",
+      "index": 7,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: Two plain recycled-fibre-style corrugated kraft cartons: a medium open regular slotted carton and one smaller closed carton beside it. Natural muted grey-brown paper, visibly flecked unbleached fibres and small paper inclusions, clean professional manufacturing, slightly varied natural tone. Clear corrugated edges, no tears, no dirt, no distressed look. No recycling symbol, green badges, environmental claims, text or branding. This is an illustrative recycled packaging product example.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-f12873b3-6663-4d9a-ade9-2a06db05691f.png",
+      "selectedMaster": "assets/media/catalogue/recycled-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/recycled-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 13076
+        },
+        {
+          "path": "assets/media/catalogue/recycled-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 57180
+        }
+      ]
+    },
+    {
+      "key": "gift-boxes",
+      "name": "Gift Boxes",
+      "subject": "A refined rectangular rigid gift box finished in deep matte navy-blue paper with a subtle restrained gold ribbon tied neatly around its fully closed matching lift-off lid. Next to it one small open ivory gift box, with its ivory lid resting flat on the tabletop directly beside it. Sharp wrapped board corners, realistic paper grain and fabric ribbon texture, tactile and understated. No glossy plastic, printed text, monograms or branding. No floating or hovering lids.",
+      "index": 8,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A refined rectangular rigid gift box finished in deep matte navy-blue paper with a subtle restrained gold ribbon tied neatly around its fully closed matching lift-off lid. Next to it one small open ivory gift box, with its ivory lid resting flat on the tabletop directly beside it. Sharp wrapped board corners, realistic paper grain and fabric ribbon texture, tactile and understated. No glossy plastic, printed text, monograms or branding. No floating or hovering lids.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-67ee16bd-d7b6-413d-918a-bc5cbe0fed28.png",
+      "selectedMaster": "assets/media/catalogue/gift-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/gift-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 10254
+        },
+        {
+          "path": "assets/media/catalogue/gift-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 33692
+        }
+      ]
+    },
+    {
+      "key": "wooden-boxes",
+      "name": "Wooden Boxes",
+      "subject": "A real natural pale plywood packing crate with visible layered plywood edges, solid timber reinforcing battens along the corners and base, small realistic nails/screws and sturdy joinery. Its removable flat plywood lid rests on the tabletop leaning safely against the crate's rear side, revealing the empty clean interior. Beside it a smaller closed wooden packing box. Honest light wood grain with subtle variation, not a cardboard box, not a cartoon wooden icon, no shipping stamps or logos.",
+      "index": 9,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: A real natural pale plywood packing crate with visible layered plywood edges, solid timber reinforcing battens along the corners and base, small realistic nails/screws and sturdy joinery. Its removable flat plywood lid rests on the tabletop leaning safely against the crate's rear side, revealing the empty clean interior. Beside it a smaller closed wooden packing box. Honest light wood grain with subtle variation, not a cardboard box, not a cartoon wooden icon, no shipping stamps or logos.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-fa2d156f-03ba-4c9e-b35d-daece19eca9f.png",
+      "selectedMaster": "assets/media/catalogue/wooden-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/wooden-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 15600
+        },
+        {
+          "path": "assets/media/catalogue/wooden-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 50660
+        }
+      ]
+    },
+    {
+      "key": "pvc-boxes",
+      "name": "PVC Boxes",
+      "subject": "Three crystal-clear foldable PVC packaging boxes in different modest rectangular sizes: one tall fully assembled empty clear box, one medium shallow empty clear gift carton, and one small clear box with an attached folding top flap open. Visible thin transparent sheet edges, subtle folded seams, realistic restrained specular highlights and refraction, slight material thickness. Ensure silhouettes remain legible against the white studio background through soft pale-grey edge reflections. No opaque paper walls, no cardboard inserts, no glass-like thick walls, no contents, no logos or labels.",
+      "index": 10,
+      "prompt": "Use case: product-mockup.\nAsset type: realistic catalogue product photograph for a premium Sri Lankan packaging manufacturer's static website.\nCreate a single landscape 16:10 commercial studio packshot. Seamless clean white background and matte white tabletop, subtle physically accurate contact shadows touching every object. Eye-level three-quarter view, approximately 25 degrees above the tabletop, professional 85mm product lens, straight perspective, soft large diffused key light from upper-left and gentle fill. Neutral daylight white balance, sharp natural fibre texture, realistic edges and manufacturing folds. No glossy CGI appearance.\nComposition: centre the entire product group, show every edge, generous 12–15% clear padding on all sides for responsive catalogue crops. Products occupy about 70–75% of the canvas width. All products and removable lids rest on the SAME tabletop; lids beside or fully seated on matching boxes, never floating. No room, people, machines, pedestal, decoration, floating parts, watermark, infographic, captions, text labels, certification badges or real customer logos. No artificial blur or exaggerated reflections.\nKeep photography lighting, background, camera and scale consistent with the rest of the set. The image represents a packaging product type, not a claim about a specific customer or material certificate.\nSubject: Three crystal-clear foldable PVC packaging boxes in different modest rectangular sizes: one tall fully assembled empty clear box, one medium shallow empty clear gift carton, and one small clear box with an attached folding top flap open. Visible thin transparent sheet edges, subtle folded seams, realistic restrained specular highlights and refraction, slight material thickness. Ensure silhouettes remain legible against the white studio background through soft pale-grey edge reflections. No opaque paper walls, no cardboard inserts, no glass-like thick walls, no contents, no logos or labels.",
+      "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-5bd26c5d-a593-4eb6-b74f-343bb1692802.png",
+      "selectedMaster": "assets/media/catalogue/pvc-boxes-master.png",
+      "sourceWidth": 1586,
+      "sourceHeight": 992,
+      "exports": [
+        {
+          "path": "assets/media/catalogue/pvc-boxes-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 4610
+        },
+        {
+          "path": "assets/media/catalogue/pvc-boxes-960.webp",
+          "width": 960,
+          "height": 600,
+          "bytes": 13570
+        }
+      ]
+    }
+  ]
+}

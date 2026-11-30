@@ -1,0 +1,211 @@
+{
+  "kind": "Generated illustrative packaging photography",
+  "note": "Generated scenes illustrate packaging materials, formats and processes. They do not depict the company premises or establish equipment, certification or customer claims.",
+  "images": {
+    "corrugated-materials": {
+      "master": "assets/media/site-imagery/corrugated-materials-master.png",
+      "src": "assets/media/site-imagery/corrugated-materials-1586.webp",
+      "srcset": "assets/media/site-imagery/corrugated-materials-640.webp 640w, assets/media/site-imagery/corrugated-materials-960.webp 960w, assets/media/site-imagery/corrugated-materials-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative close-up of layered corrugated board and visible flute profiles",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "packaging-production": {
+      "master": "assets/media/site-imagery/packaging-production-master.png",
+      "src": "assets/media/site-imagery/packaging-production-1586.webp",
+      "srcset": "assets/media/site-imagery/packaging-production-640.webp 640w, assets/media/site-imagery/packaging-production-960.webp 960w, assets/media/site-imagery/packaging-production-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative corrugated carton production workbench with board sheets and converting equipment",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "printed-diecut-packaging": {
+      "master": "assets/media/site-imagery/printed-diecut-packaging-master.png",
+      "src": "assets/media/site-imagery/printed-diecut-packaging-1586.webp",
+      "srcset": "assets/media/site-imagery/printed-diecut-packaging-640.webp 640w, assets/media/site-imagery/printed-diecut-packaging-960.webp 960w, assets/media/site-imagery/printed-diecut-packaging-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative printed mailer, retail carton and handled box with navy and amber graphics",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "specialty-packaging": {
+      "master": "assets/media/site-imagery/specialty-packaging-master.png",
+      "src": "assets/media/site-imagery/specialty-packaging-1586.webp",
+      "srcset": "assets/media/site-imagery/specialty-packaging-640.webp 640w, assets/media/site-imagery/specialty-packaging-960.webp 960w, assets/media/site-imagery/specialty-packaging-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative handmade, gift, clear PVC and wooden packaging formats",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "printing-process": {
+      "master": "assets/media/site-imagery/printing-process-master.png",
+      "src": "assets/media/site-imagery/printing-process-1586.webp",
+      "srcset": "assets/media/site-imagery/printing-process-640.webp 640w, assets/media/site-imagery/printing-process-960.webp 960w, assets/media/site-imagery/printing-process-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative packaging printing rollers guiding a navy and amber carton blank",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "custom-structures": {
+      "master": "assets/media/site-imagery/custom-structures-master.png",
+      "src": "assets/media/site-imagery/custom-structures-1586.webp",
+      "srcset": "assets/media/site-imagery/custom-structures-640.webp 640w, assets/media/site-imagery/custom-structures-960.webp 960w, assets/media/site-imagery/custom-structures-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative partitioned carton, die-cut blank and self-locking corrugated mailer",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "quality-inspection": {
+      "master": "assets/media/site-imagery/quality-inspection-master.png",
+      "src": "assets/media/site-imagery/quality-inspection-1586.webp",
+      "srcset": "assets/media/site-imagery/quality-inspection-640.webp 640w, assets/media/site-imagery/quality-inspection-960.webp 960w, assets/media/site-imagery/quality-inspection-1586.webp 1586w",
+      "width": 1586,
+      "height": 992,
+      "alt": "Illustrative corrugated board and carton inspection workbench with ruler and square",
+      "provenance": "Generated illustrative photography; not evidence of a specific company facility or equipment."
+    },
+    "corrugated-products": {
+      "key": "value-added-corrugated",
+      "master": "assets/media/catalogue/value-added-corrugated-master.png",
+      "src": "assets/media/catalogue/value-added-corrugated-960.webp",
+      "srcset": "assets/media/catalogue/value-added-corrugated-480.webp 480w, assets/media/catalogue/value-added-corrugated-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative printed corrugated cartons with navy and amber graphics"
+    },
+    "die-cut-products": {
+      "key": "die-cut-boxes",
+      "master": "assets/media/catalogue/die-cut-boxes-master.png",
+      "src": "assets/media/catalogue/die-cut-boxes-960.webp",
+      "srcset": "assets/media/catalogue/die-cut-boxes-480.webp 480w, assets/media/catalogue/die-cut-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative open and closed self-locking die-cut corrugated mailer boxes"
+    }
+  },
+  "pages": {
+    "index": [
+      {
+        "selector": ".corp-about-photo img",
+        "image": "packaging-production",
+        "presentation": "editorial"
+      },
+      {
+        "selector": ".corp-solutions article:nth-child(1) img",
+        "image": "corrugated-products",
+        "presentation": "product"
+      },
+      {
+        "selector": ".corp-solutions article:nth-child(2) img",
+        "image": "printed-diecut-packaging",
+        "presentation": "product"
+      },
+      {
+        "selector": ".corp-solutions article:nth-child(3) img",
+        "image": "specialty-packaging",
+        "presentation": "product"
+      }
+    ],
+    "about": [
+      {
+        "selector": ".about-hero-photo img",
+        "image": "packaging-production",
+        "presentation": "hero"
+      },
+      {
+        "selector": ".about-main-photo img",
+        "image": "packaging-production",
+        "presentation": "editorial"
+      },
+      {
+        "selector": ".about-detail-photo img",
+        "image": "corrugated-materials",
+        "presentation": "detail"
+      },
+      {
+        "selector": ".company-services-photo img",
+        "image": "printing-process",
+        "presentation": "editorial"
+      },
+      {
+        "selector": ".about-approach-photo img",
+        "image": "printing-process",
+        "presentation": "hero"
+      }
+    ],
+    "products": [
+      {
+        "selector": ".catalogue-hero-photo img",
+        "image": "corrugated-materials",
+        "presentation": "hero"
+      }
+    ],
+    "capabilities": [
+      {
+        "selector": ".capabilities-hero-photo img",
+        "image": "packaging-production",
+        "presentation": "hero"
+      },
+      {
+        "selector": "#printing .capability-card-photo img",
+        "image": "printing-process",
+        "presentation": "process"
+      },
+      {
+        "selector": "#die-cutting .capability-card-photo img",
+        "image": "die-cut-products",
+        "presentation": "product"
+      },
+      {
+        "selector": "#custom-structures .capability-card-photo img",
+        "image": "custom-structures",
+        "presentation": "product"
+      },
+      {
+        "selector": "#finishing .capability-card-photo img",
+        "image": "printed-diecut-packaging",
+        "presentation": "product"
+      },
+      {
+        "selector": ".capability-cta-photo img",
+        "image": "corrugated-materials",
+        "presentation": "hero"
+      }
+    ],
+    "industries": [
+      {
+        "selector": ".internal-hero .hero-image img",
+        "image": "specialty-packaging",
+        "presentation": "hero"
+      }
+    ],
+    "quality": [
+      {
+        "selector": ".quality-hero .capabilities-hero-photo img",
+        "image": "quality-inspection",
+        "presentation": "hero"
+      },
+      {
+        "selector": ".quality-photo-frame img",
+        "image": "quality-inspection",
+        "presentation": "editorial"
+      }
+    ],
+    "contact": [
+      {
+        "selector": ".enquiry-hero-photo",
+        "image": "printed-diecut-packaging",
+        "presentation": "hero"
+      }
+    ],
+    "quotation": [
+      {
+        "selector": ".enquiry-hero-photo",
+        "image": "printed-diecut-packaging",
+        "presentation": "hero"
+      }
+    ]
+  },
+  "social_image": "assets/media/site-imagery/printed-diecut-packaging-1586.webp"
+}

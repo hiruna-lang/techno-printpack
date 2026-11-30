@@ -17,9 +17,10 @@ NAV_ITEMS = [
 
 SUBMENUS = {
     'about': [
-        ('about.html#company-information', 'Company Information'),
-        ('about.html#why-us', 'Why Choose Us'),
-        ('about.html#principles', 'Vision & Commitments'),
+        ('about.html#company-information', 'Who We Are'),
+        ('about.html#principles', 'Vision & Mission'),
+        ('about.html#core-values', 'Our Core Values'),
+        ('capabilities.html#our-services', 'Our Services'),
         ('quality.html#certifications', 'Certifications & Documentation'),
     ],
     'industries': [
@@ -124,7 +125,7 @@ def render_footer(base_path=""):
         f'          <li><a href="{base_path}products.html#corrugated">Corrugated Packaging</a></li>\n'
         f'          <li><a href="{base_path}products.html#printed">Printed Packaging</a></li>\n'
         f'          <li><a href="{base_path}products.html#custom">Custom Structures</a></li>\n'
-        f'          <li><a href="{base_path}capabilities.html">Manufacturing Capabilities</a></li>\n'
+        f'          <li><a href="{base_path}capabilities.html">Our Services &amp; Capabilities</a></li>\n'
         '        </ul>\n'
         '      </nav>\n'
         '    </section>\n'

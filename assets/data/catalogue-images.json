@@ -1,0 +1,96 @@
+{
+  "kind": "generated illustrative product packshots",
+  "note": "Images are illustrative packaging examples. Final materials, dimensions and printing are agreed for your product.",
+  "images": {
+    "Value-Added Corrugated Boxes": {
+      "key": "value-added-corrugated",
+      "master": "assets/media/catalogue/value-added-corrugated-master.png",
+      "src": "assets/media/catalogue/value-added-corrugated-960.webp",
+      "srcset": "assets/media/catalogue/value-added-corrugated-480.webp 480w, assets/media/catalogue/value-added-corrugated-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative printed corrugated cartons with navy and amber graphics"
+    },
+    "Handmade Boxes": {
+      "key": "handmade-boxes",
+      "master": "assets/media/catalogue/handmade-boxes-master.png",
+      "src": "assets/media/catalogue/handmade-boxes-960.webp",
+      "srcset": "assets/media/catalogue/handmade-boxes-480.webp 480w, assets/media/catalogue/handmade-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative hand-wrapped ivory paperboard boxes with removable lids"
+    },
+    "Standard Corrugated Boards & Boxes": {
+      "key": "standard-corrugated",
+      "master": "assets/media/catalogue/standard-corrugated-master.png",
+      "src": "assets/media/catalogue/standard-corrugated-960.webp",
+      "srcset": "assets/media/catalogue/standard-corrugated-480.webp 480w, assets/media/catalogue/standard-corrugated-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative standard corrugated carton beside flat corrugated board sheets"
+    },
+    "Die-Cut Corrugated Boxes": {
+      "key": "die-cut-boxes",
+      "master": "assets/media/catalogue/die-cut-boxes-master.png",
+      "src": "assets/media/catalogue/die-cut-boxes-960.webp",
+      "srcset": "assets/media/catalogue/die-cut-boxes-480.webp 480w, assets/media/catalogue/die-cut-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative open and closed self-locking die-cut corrugated mailer boxes"
+    },
+    "Food-Grade Produce Packaging": {
+      "key": "produce-packaging",
+      "master": "assets/media/catalogue/produce-packaging-master.png",
+      "src": "assets/media/catalogue/produce-packaging-960.webp",
+      "srcset": "assets/media/catalogue/produce-packaging-480.webp 480w, assets/media/catalogue/produce-packaging-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative ventilated corrugated produce tray holding mangoes and citrus"
+    },
+    "Industrial Packaging": {
+      "key": "industrial-packaging",
+      "master": "assets/media/catalogue/industrial-packaging-master.png",
+      "src": "assets/media/catalogue/industrial-packaging-960.webp",
+      "srcset": "assets/media/catalogue/industrial-packaging-480.webp 480w, assets/media/catalogue/industrial-packaging-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative reinforced industrial cartons with protective corrugated inserts"
+    },
+    "Recycled Boxes": {
+      "key": "recycled-boxes",
+      "master": "assets/media/catalogue/recycled-boxes-master.png",
+      "src": "assets/media/catalogue/recycled-boxes-960.webp",
+      "srcset": "assets/media/catalogue/recycled-boxes-480.webp 480w, assets/media/catalogue/recycled-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative natural fibre-textured recycled packaging cartons"
+    },
+    "Gift Boxes": {
+      "key": "gift-boxes",
+      "master": "assets/media/catalogue/gift-boxes-master.png",
+      "src": "assets/media/catalogue/gift-boxes-960.webp",
+      "srcset": "assets/media/catalogue/gift-boxes-480.webp 480w, assets/media/catalogue/gift-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative navy gift box with a gold ribbon beside an ivory gift box"
+    },
+    "Wooden Boxes": {
+      "key": "wooden-boxes",
+      "master": "assets/media/catalogue/wooden-boxes-master.png",
+      "src": "assets/media/catalogue/wooden-boxes-960.webp",
+      "srcset": "assets/media/catalogue/wooden-boxes-480.webp 480w, assets/media/catalogue/wooden-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative plywood packing boxes with timber reinforcement and a removable lid"
+    },
+    "PVC Boxes": {
+      "key": "pvc-boxes",
+      "master": "assets/media/catalogue/pvc-boxes-master.png",
+      "src": "assets/media/catalogue/pvc-boxes-960.webp",
+      "srcset": "assets/media/catalogue/pvc-boxes-480.webp 480w, assets/media/catalogue/pvc-boxes-960.webp 960w",
+      "width": 960,
+      "height": 600,
+      "alt": "Illustrative transparent PVC cartons with folded seams and tuck flaps"
+    }
+  }
+}

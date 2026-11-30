@@ -1,0 +1,27 @@
+{
+  "mode": "Built-in image_gen__imagegen edit",
+  "source": "assets/media/factory-111A1618-1600.webp",
+  "scope": "Homepage Who We Are image only",
+  "request": "Replace all five recognizable worker faces with fictional generated faces while retaining the factory scene, company text, caption and layout.",
+  "prompt": "Use case: precise-object-edit.\nAsset type: homepage company-introduction factory photograph.\nInput image 1 is the EDIT TARGET: an actual corrugated packaging production scene with FIVE adult male workers.\nPrimary request: replace ALL recognizable human facial identities with fictional AI-generated adult worker faces. This includes the man by the fan at far-left, the large foreground man in side profile, the partly hidden worker behind his left shoulder, the small rear-centre worker, and the foreground man on the right. Do not retain the original likeness of any person, even in the background.\nChange only the people’s faces and, where necessary to make a clearly different fictional identity, their hairstyles/facial hair. Create natural-looking fictional South Asian adult male workers, with distinctly different facial bone structure, eye shapes, noses and facial hair from the source individuals. Preserve natural skin texture, appropriate age, realistic eyes, clean anatomy and a professional candid documentary appearance. They must look like real people photographed in this scene, not cartoons, plastic avatars, face blurs or glowing AI art.\nINVARIANTS: keep exactly the same five worker positions, number of people, body sizes, navy polo uniforms, hand positions, working poses, gaze directions, and natural occlusion. Preserve the exact factory environment: foreground stack of corrugated sheets, all machinery and mechanisms on the right, the carton being handled, industrial fan, columns, grey rear wall, green factory floor, red fire-hose reel and all other equipment. Keep the same camera angle, framing, perspective, depth, textures and subdued photographic colour grade. Match lighting and face shadows to the source.\nLeave every factory sign and label unchanged, including “Die Section” and the blue fire-hose-reel sign. Do not add logos, captions, objects, people or watermarks. No factory redesign or machinery replacement. Output an opaque landscape photo at the same approximately 3:2 aspect ratio. This is an edited illustrative worker scene, not a portrait of actual company staff.",
+  "generatedPath": "C:\\Users\\hirun\\.codex\\generated_images\\01a1a096-f1e6-75a3-9593-902fcdd1e64d\\exec-357caad3-f6de-47f1-93ee-ec9740e77e22.png",
+  "selectedMaster": "assets/media/factory-team-fictional-faces-master.png",
+  "exports": [
+    {
+      "path": "assets/media/factory-team-fictional-faces-640.webp",
+      "width": 640,
+      "height": 427,
+      "bytes": 50028
+    },
+    {
+      "path": "assets/media/factory-team-fictional-faces-1536.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 186530
+    }
+  ],
+  "source_dimensions": [
+    1536,
+    1024
+  ]
+}

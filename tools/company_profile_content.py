@@ -18,7 +18,7 @@ def profile_cta():return '<section class="cta section"><div class="container"><d
 
 # Keep local company/Farm navigation changes in generated output.
 dropdowns['industries']=[('index.html','Techno Industries'),(None,'Grand Techno'),('farm/index.html','Green Techno Farm')]
-dropdowns['about']=[(url,'Vision & Commitments' if url=='about.html#principles' else label) for url,label in dropdowns['about']]
+dropdowns['about']=list(SUBMENUS['about'])
 previous_brand=brand
 def brand(white=False):
  return '<a class="brand profile-logo" href="index.html" aria-label="Techno Industries home"><img src="assets/media/profile/company-logo.png" width="525" height="66" alt="Techno Industries"></a>'
@@ -51,8 +51,8 @@ pages['products']=('Products & Packaging','Explore the Techno Industries range: 
 title,desc,body=pages['about']
 company_copy='<div class="about-story" id="company-information">'+label('WHO WE ARE')+'<h2>Techno Industries</h2><p>'+profile['overview']+'</p><p>We serve exporters, manufacturers, supermarkets, plantations, retailers and logistics companies, with a commitment to continuous improvement, sustainability and strict quality control.</p>'+btn('Our Capabilities','capabilities.html')+'<p class="group-context">A strategic arm of <a href="#group">Techno Group.</a></p></div></div>'
 body=re.sub(r'<div class="about-story"[^>]*>.*?</div></div>',lambda _:company_copy,body,count=1,flags=re.S)
-principles='<div class="about-principles" id="principles"><article><i data-lucide="goal" aria-hidden="true"></i><div><h3>Our Vision</h3><p>'+profile['vision']+'</p></div></article><article><i data-lucide="layers" aria-hidden="true"></i><div><h3>Our Focus</h3><p>Quality, innovation and customer service underpin our value-added corrugated packaging solutions.</p></div></article><article><i data-lucide="gem" aria-hidden="true"></i><div><h3>Our Commitment</h3><ul>'+''.join(f'<li><i data-lucide="check" aria-hidden="true"></i>{item}</li>' for item in profile['commitments'])+'</ul></div></article></div>'
-body=re.sub(r'<div class="about-principles"[^>]*>.*?(?=<details class="about-group")',lambda _:principles,body,count=1,flags=re.S)
+# Client-requested direction and values sections are rendered by company_sections.py.
+body=re.sub(r'<div class="about-principles"[^>]*>.*?(?=<details class="about-group")',lambda _:'',body,count=1,flags=re.S)
 body=re.sub(r'(<details class="about-group" id="why-us">).*?</details>',lambda m:m[1]+'<summary>Why Choose Techno Industries <span aria-hidden="true">+</span></summary><p>Our strength lies in combining technical expertise, advanced manufacturing technology and food-grade certified materials. The product range covers corrugated and die-cut packaging as well as handmade, recycled, gift, wooden and PVC boxes.</p><a class="text-link" href="products.html">Explore the product range <span>↗</span></a></details>',body,count=1,flags=re.S)
 body=re.sub(r'(<details class="about-group" id="group">).*?</details>',lambda m:m[1]+'<summary>Part of Techno Group <span aria-hidden="true">+</span></summary><p>The corporate group comprises Techno Industries, Grand Techno and Green Techno Farm.</p><a class="text-link" href="farm/index.html">Explore Green Techno Farm <span>↗</span></a></details>',body,count=1,flags=re.S)
 body=body.replace('From material selection to printing and finishing, define the details that matter for your product. Discuss dimensions, structure and quality requirements with our team.','Technical expertise, manufacturing technology, food-grade certified materials and strict quality control support the durability, structural integrity and presentation of our packaging.')

@@ -215,9 +215,10 @@ body.page-index .packaging-banner h1 > span { display: block; color: #343434; }
 .packaging-banner .banner-product-stage {
   position: absolute;
   left: 47%;
-  top: 6.5%;
+  /* Fixed contact plane inside the pedestal's top, with no vertical drift. */
+  top: 14.5%;
   width: 46.5%;
-  height: 72%;
+  height: 65%;
   aspect-ratio: auto;
   z-index: 1;
 }

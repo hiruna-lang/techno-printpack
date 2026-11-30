@@ -15,10 +15,10 @@
 @media(max-width:700px){.page-products .catalogue-heading h2 br{display:initial}}
 /* Crop the actual production photographs around the packaging materials. */
 .page-products .catalogue-hero-photo img{transform:scale(2.1);transform-origin:left 70%}
-.page-products .catalogue-card:first-child .catalogue-card-image img{transform:scale(1.75);transform-origin:left 65%}
-.page-products .catalogue-card:first-child:hover .catalogue-card-image img{transform:scale(1.8)}
-.page-products .catalogue-card:nth-child(2) .catalogue-card-image img{transform:scale(1.65);transform-origin:70% 80%}
-.page-products .catalogue-card:nth-child(2):hover .catalogue-card-image img{transform:scale(1.7)}
+.page-products .catalogue-card-image.is-packshot{background:#fff;border-bottom:1px solid #edf0f3}
+.page-products .catalogue-card .catalogue-card-image.is-packshot img{display:block;width:100%;height:100%;padding:0;object-fit:contain;object-position:center;transform:none;transform-origin:center;transition:none}
+.page-products .profile-pvc-example.is-packshot{background:#fff}
+.page-products .profile-pvc-example.is-packshot img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:center}
 .page-products .catalogue-cta-photo img{transform:scale(2.1);transform-origin:left 70%}
 
 /* Keep the closing enquiry band distinct from the footer while retaining the brand palette. */

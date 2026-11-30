@@ -1,6 +1,6 @@
 """Shared header renderer, with compatibility hooks for the content layers."""
 dropdowns={
- 'about':[('about.html#company-information','Company Information'),('about.html#why-us','Why Choose Us'),('about.html#principles','Vision, Mission & Values'),('quality.html#certifications','Certifications & Documentation')],
+ 'about':[('about.html#company-information','Who We Are'),('about.html#principles','Vision & Mission'),('about.html#core-values','Our Core Values'),('capabilities.html#our-services','Our Services'),('quality.html#certifications','Certifications & Documentation')],
  'industries':[('index.html','Techno Industries'),(None,'Grand Techno'),(None,'Techno Farm')]}
 short_labels['about']='About Us'
 exec(compile((R/'tools/navigation_markup.py').read_text(encoding='utf-8'),str(R/'tools/navigation_markup.py'),'exec'),globals())

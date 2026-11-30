@@ -13,23 +13,31 @@ The user-supplied **Technopack 2.pdf** is the primary source for packaging-compa
 ## Pages and preview
 
 - `index.html`: Home, with a six-image automatic packaging carousel.
-- `about.html`: Company overview, actual vision, focus, commitments and group details.
+- `about.html`: Who We Are, Vision & Mission, Core Values, services introduction, leadership and group details.
 - `products.html`: Ten product lines, category filters, carton structures and PVC formats.
-- `capabilities.html`: Printing, die-cutting, structures, finishing, flutes and board options.
+- `capabilities.html`: Six packaging service groups, with printing, die-cutting, structures, finishing, flutes and board options.
 - `industries.html`: The eight sectors listed in the profile.
 - `quality.html`: Source-backed certification/material statements and documentation requests.
-- `quotation.html`: Frontend enquiry builder with product, flute, board and finish choices.
-- `contact.html`: Published address, phone/mobile and all three email addresses; enquiry draft builder.
+- `quotation.html`: Simple Enquiry page with name, email, optional contact number and message.
+- `contact.html`: Published address, two telephone numbers, three email addresses, map and a link to the Enquiry page.
 
 Gallery has been removed from public pages, header, footer and sitemap. The original photos remain available. The existing Farm site and its navigation link are preserved.
+
+### Company sections requested by the client
+
+The About Us submenu links directly to Who We Are, Vision & Mission, Core Values, Our Services and Certifications & Documentation. Who We Are uses `about.html#company-information`; direction and values use `#principles` and `#core-values`. The About page introduces all six service groups using an actual production photograph. `capabilities.html#our-services` provides the service overview before the existing manufacturing details. The homepage company summary and all ten page headers/footers use the same terminology.
+
+The vision retains the wording from the supplied profile. The mission is newly drafted website copy based on the profile's company overview, quality focus and commitments; the PDF did not supply a separate mission statement. Core-value descriptions explain the documented focus areas of Quality, Innovation and Customer Service. `content_provenance` in `assets/data/company-profile.json` distinguishes source wording from these editorial summaries. Service groups are drawn from profile pages 7–13; no additional manufacturing, testing or certification claims were added.
+
+Edit the content in `assets/data/company-profile.json`, the section renderer in `tools/company_sections.py` and the scoped layout in `assets/css/company-story.css`. Run `python tools/company_sections.py` to refresh only the About and Capabilities main content and metadata. The full builder also applies this renderer. Do not run the full builder over independent page edits merely to update these sections. Existing owner/group sections, products, quality information and enquiry functionality are retained.
 
 Preview with VS Code Live Server, open `index.html` directly, or run:
 
 ```powershell
-python -m http.server 5173 --bind 127.0.0.1
+python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Visit http://127.0.0.1:5173/. Internet access loads Google Fonts, pinned GSAP/ScrollTrigger, Swiper, Lucide and the map embed. Content has font fallbacks and remains readable without those libraries.
+Visit http://127.0.0.1:8765/. Internet access loads Google Fonts, pinned GSAP/ScrollTrigger, Swiper, Lucide and the map embed. Content has font fallbacks and remains readable without those libraries.
 
 ## Authoring structure
 
@@ -52,7 +60,7 @@ About Us and the existing Industries item have dropdowns. Other header items are
 
 `assets/css/navigation.css` loads last so all pages share the same navigation design. It uses CSS opacity/transform transitions, staggered link reveals, a grid accordion and reduced-motion overrides. `assets/js/navigation.js` loads before optional third-party libraries and provides submenu states, closed-panel `inert`, mobile focus wrapping, outside dismissal and back/forward restoration. A normal initial page-load event does not dismiss an already opened menu. Header heights stay 79px on desktop/tablet and 69px on mobile; sticky state changes the shadow without scaling the logo or shifting content. Without JavaScript the mobile navigation stays expanded in normal document flow, and desktop dropdowns remain available through hover or keyboard focus.
 
-Run `python tools/check_navigation.py http://127.0.0.1:5173` against a local static preview to check responsive layouts, keyboard/touch controls, submenu destinations, reduced motion and the no-JavaScript fallback. Navigation refreshes preserve page bodies, hero/carousel content and footers.
+Run `python tools/check_navigation.py http://127.0.0.1:8765` against a local static preview to check responsive layouts, keyboard/touch controls, submenu destinations, reduced motion and the no-JavaScript fallback. Navigation refreshes preserve page bodies, hero/carousel content and footers.
 
 The packaging-site logo is the actual Techno Industries wordmark extracted from the PDF, stored at `assets/media/profile/company-logo.png`. The footer places it on white for contrast. The older generated logo files remain in the repository but are not used by the main header/footer.
 
@@ -60,15 +68,27 @@ Original company images under `images/` remain untouched. Existing 640px/1600px 
 
 `assets/media/profile/` contains examples extracted from the company profile, labelled as examples rather than specific stock packshots. Original vector diagrams are labelled as illustrations. Replace them with approved product packshots when available, updating alt text, dimensions and captions.
 
-The six homepage product images change every five seconds with a 1.2-second crossfade and gentle zoom/movement. There are no carousel arrows, dots or manual controls. The heading, description and CTA buttons stay fixed. Autoplay and in-flight image motion pause when the tab is inactive or the hero is offscreen; reduced-motion visitors see a static image. The first image remains visible without JavaScript.
+### Product catalogue images
 
-## Enquiries and WhatsApp
+All ten catalogue cards now use coordinated, photorealistic illustrative product packshots in `assets/media/catalogue/`. The matching PVC image also appears in the separate PVC range section. The original factory photographs, profile extracts and vector illustrations are preserved. The new images illustrate product categories; they are not photographs of approved company stock or evidence of a material certification. One short note below the grid explains their illustrative role.
 
-Forms validate fields and prepare messages in memory. Nothing is sent or stored until the visitor sends it in their email or messaging app. Contact provides an email draft and copy action. Quotation includes product type, quantity, dimensions, flute, board, finish and print requirements. Product cards preselect a supported quotation type.
+`assets/data/catalogue-images.json` maps each existing product name to its image, descriptive alt text and responsive 480px/960px WebP sources. PNG masters are retained beside the web exports. `tools/catalogue-packshot-generation.json` records all exact prompts, selected paths and export metadata from the built-in image-generation tool. Product names, descriptions, categories, specifications and enquiry links are unchanged.
 
-The PDF publishes a mobile telephone number but does not confirm WhatsApp service. `assets/js/config.js` therefore keeps `whatsappNumber` empty. After confirmation, enter the official number as international digits only, without plus signs, spaces or a local leading zero. WhatsApp controls then open an encoded message for the visitor to review and send. Do not claim successful submission merely because another app opens.
+The `.is-packshot` rules in `assets/css/products.css` centre each image with `object-fit: contain`, a white surface and no cropping or hover zoom. The existing two-column mobile catalogue remains intact. Edit the mapping, then run `python tools/catalogue_images.py` to update only the product image areas and their note. The same final image pass is included in the static builder; do not rebuild the whole site just to update catalogue images.
 
-The published email contacts are `sampath@technoind.biz`, `gayani@technoind.biz` and `info@technoind.biz`. The main enquiry inbox remains `info@technoind.biz`. Business hours and official social profiles are not supplied in the PDF. The map uses the company name/address search; confirm the exact pin directly before replacing it with a verified embed.
+The six homepage product images change every five seconds with a stationary 1.2-second crossfade. There are no carousel arrows, dots or manual controls. The heading, description and CTA buttons stay fixed. Autoplay and in-flight fades pause when the tab is inactive or the hero is offscreen; reduced-motion visitors see a static image. The first image remains visible without JavaScript.
+
+## Contact and enquiries
+
+The Contact page presents the company?s published address, both phone numbers and all three email addresses as clear, clickable contact cards. It retains the location map and links to the separate Enquiry page. There is no form on Contact.
+
+`quotation.html` is now the simple Enquiry page, preserving all existing incoming links. It asks only for name, email, an optional contact number and a message. Quantity, dimensions, product/material selectors, printing fields and the preview/copy panel have been removed at the client?s request. A product-card link still uses its existing `?type=` value to prefill the message. No database or backend is involved.
+
+The Email Enquiry button opens a formatted email draft; the optional WhatsApp button opens a formatted chat message. Visitors review and send in their chosen app. The page does not claim an enquiry was sent by the website, and fields remain available after handoff. Validation covers required name/email/message, email format and an optional telephone number. Without JavaScript, direct contact links and a native email-form fallback remain available.
+
+`assets/js/config.js` controls the recipient inbox and WhatsApp number. The current configuration is preserved: `info@technoind.biz` and `94777777648`. To hide WhatsApp, set `whatsappNumber` to an empty string; no number is invented as a fallback. The PDF?s source flags remain unchanged. Business hours and social profiles are not supplied. The map searches the published address; the page advises visitors to contact the team for directions.
+
+The two page templates are `tools/templates/contact-simple.html` and `tools/templates/enquiry-simple.html`. The published details are read from `assets/data/company-profile.json` by `tools/simple_enquiries.py`. The layout is in `assets/css/enquiries.css` and validation/app handoff is in `assets/js/enquiry.js`, loaded before optional animation libraries. Run `python tools/simple_enquiries.py` to refresh just these two main regions and their page-specific metadata/assets. The static builder applies the same renderer; the full builder was not run for this update.
 
 ## Deploy
 
@@ -78,17 +98,17 @@ Canonicals, Open Graph metadata, sitemap and organization data use `https://www.
 
 ## Verification
 
-With a preview server running:
+With a preview server running, use the focused checks for the current interfaces:
 
 ```powershell
-python tools/check_company_profile.py
-python tools/qa.py
-python tools/check_contact.py
+python tools/check_enquiries.py http://127.0.0.1:8765
+python tools/check_hero.py http://127.0.0.1:8765
+python tools/check_navigation.py http://127.0.0.1:8765
 ```
 
-The source check verifies all ten products, eight sectors, structures, material/finish choices, product enquiry preselection, prepared enquiry preferences, contact addresses, source-backed certification statements and preserved Farm navigation. General QA covers eight pages at 320, 375, 430, 768, 1024, 1440 and 1920px, local assets/links, JavaScript exceptions, menus, filters and enquiry validation. `tools/preview_company_profile.py` saves visual review screenshots under ignored `tmp/content-audit/`.
+The enquiry check covers Contact and Enquiry at seven widths, published details, required-field validation, formatted email/WhatsApp handoff, all ten product contexts, no-JavaScript fallback, no false sent confirmation, and no local message submission/storage. Messaging app openings are intercepted in testing; no enquiries are sent. The older contact/company-profile migration checks assumed the retired advanced forms and are not current enquiry checks. Avoid a full-site rebuild for a focused content or form update.
 
-No enquiry is sent in testing. Lighthouse scores have not been measured and are not guaranteed. Hosting, third-party fonts/libraries/maps and network conditions affect final performance.
+Lighthouse scores have not been measured and are not guaranteed. Hosting, third-party fonts/libraries/maps and network conditions affect final performance.
 
 ### Original hero video asset
 The previously supplied video remains preserved in `assets/video/`; the current homepage displays the six corrugated packaging images instead.
@@ -99,13 +119,29 @@ The current presentation follows the conventional corporate layout direction of 
 ### Owner photograph
 The user identified `factory-111A1078-1600.webp` as the company owner's photograph. The About page now includes it in the Leadership section (`about.html#leadership`). A separate, gently brightened and colour-balanced version was made using the built-in image editing tool. Original RAW and WebP files remain untouched. The enhanced master is `assets/media/owner-portrait-master.png`; responsive website exports are `owner-portrait-1600.webp` and `owner-portrait-640.webp` in the same directory. The exact edit prompt is recorded in `tools/owner-portrait-edit-notes.txt`. No name, personal message or additional professional title was supplied or invented.
 
+### Packaging and process photography (current)
+
+The eight main packaging pages use seven new generated photographic scenes for corrugated materials, converting production, printed cartons, specialty formats, printing, custom structures and inspection. The homepage solution cards also reuse an accepted corrugated catalogue packshot. The final mapping replaces 21 old photo placements and the eight Open Graph images. Original company photographs and earlier generated files remain preserved; the owner portrait, official logos/marks, six-frame hero carousel, current catalogue and Farm/Grand Techno imagery are unchanged.
+
+The selected PNG masters and 640px, 960px and 1586px WebPs are in `assets/media/site-imagery/`. `assets/data/site-imagery.json` maps each page selector to its image, responsive sources, dimensions and descriptive alt text. Scenes are illustrative and do not establish company-facility, equipment or client claims. The homepage production caption identifies its illustrative scene. No generated workers, customer logos, machine models or certification marks were added.
+
+`tools/site-imagery-generation.json` records the exact prompts, selected source files and built-in `image_gen__imagegen` mode. `tools/prepare_site_imagery.py` exports responsive WebPs from the preserved masters using Pillow; it does not generate or retouch artwork. `assets/css/site-imagery.css` keeps product collections fully visible with `contain`, while production/material photos fill their existing frames. It does not style the owner photograph, navigation or hero carousel.
+
+After changing the mapping, apply the images without rebuilding other page content:
+
+```powershell
+python tools/site_imagery.py
+```
+
+The main authoring pipeline and focused company/enquiry updaters apply the same final imagery pass. Avoid running the full builder over independent direct HTML edits. The older fictional-face homepage scene and its edit notes remain archived but are no longer displayed.
+
 
 ### Homepage packaging banner (current)
 The homepage banner uses six colour-printed concept versions of the original product compositions, with a scoped navy/amber/neutral design and larger, high-contrast text. Edit `tools/templates/home-hero.html` for the source markup, `assets/css/home-banner.css` for its layout and typography, and `assets/js/home-banner.js` for its automatic image crossfade. `tools/corporate_refresh.py` reads this template when generating the homepage. The first image and all content are usable without JavaScript. The slideshow has no manual controls, respects reduced motion and pauses outside the viewport or in a hidden tab.
 
-Original plain PNGs and WebPs in `assets/media/hero-products/` are preserved. The printed versions live in `assets/media/hero-products/printed/`, with generated transparent PNG masters and optimized 640px/1024px WebPs. Only the first image loads immediately; subsequent images load as needed. The former JS-created hero and overlapping feature strip have been replaced by static, accessible HTML. Contact and capability page edits made directly in HTML were preserved during this update; the full-site generator was not run.
+Original plain PNGs and WebPs in `assets/media/hero-products/` and the first printed versions in `assets/media/hero-products/printed/` are preserved. The current, grounded printed versions live in `assets/media/hero-products/grounded/`, with generated transparent PNG masters and optimized 640px/1024px WebPs. Rear cartons sit lower in the compositions, gift-box lids rest on their boxes, and close contact shadows anchor the products to the existing round pedestal. Only the first image loads immediately; subsequent images load as needed. The former JS-created hero and overlapping feature strip have been replaced by static, accessible HTML. Contact and capability page edits made directly in HTML were preserved during this update; the full-site generator was not run.
 
-The printed graphics are illustrative packaging concepts, not verified customer projects. The requested Pizza Hut print appears on the closed shallow pizza-box form in frame 6; the other frames use category-based retail, produce, tea, gift, bakery and industrial graphics. No Pizza Hut customer relationship is claimed. The first image alt text and screen-reader-only figure caption identify the conceptual imagery without adding visible carousel labels or controls. `tools/printed-packaging-generation.json` records every exact built-in image-generation prompt, the Pizza Hut print-style reference, and all source/export paths. The separate corrugated-wave background, six-frame timing, positions, dimensions, CSS and JavaScript are unchanged.
+The printed graphics are illustrative packaging concepts, not verified customer projects. The requested Pizza Hut print appears on the closed shallow pizza-box form in frame 6; the other frames use category-based retail, produce, tea, gift, bakery and industrial graphics. No Pizza Hut customer relationship is claimed. The first image alt text and screen-reader-only figure caption identify the conceptual imagery without adding visible carousel labels or controls. `tools/printed-packaging-generation.json` records the original print prompts and Pizza Hut print-style reference; `tools/grounded-packaging-generation.json` records the exact built-in grounding edit prompts, revisions and selected asset paths. The corrugated-wave background and five-second timing are preserved. Images crossfade in place for 1.2 seconds, with no zoom or vertical drift. The carousel JavaScript is unchanged.
 
 The desktop hero now budgets its height against the viewport so the complete capability strip is visible on common laptop/desktop opening screens. Short windows use tighter spacing and proportionate heading sizes; very narrow screens retain a natural stacked layout. The strip uses a white surface, navy headings, slate descriptions, gold icons and neutral dividers, with its final colours in `assets/css/brand-theme.css`. It follows the same 1180px content grid as the header and hero text, with four desktop columns and two tablet/mobile columns. Its mobile layout has no negative overlap. Sizing rules live in `assets/css/home-theme.css`; the text, six-image carousel, product aspect ratios and navigation are unchanged.
 
@@ -117,7 +153,7 @@ The desktop hero now budgets its height against the viewport so the complete cap
 ### Product display scene
 The homepage product scene is styled in `assets/css/home-theme.css` and uses `assets/media/hero-products/corrugated-wave-background-1838.webp`, with 1200px and 800px responsive exports. This is a decorative generated studio background based on the user's supplied UI reference, not a company-facility photograph. The roughly 78KiB desktop WebP contains pale architectural curves, realistic kraft corrugated waves, a fine orange accent edge, the empty stone pedestal and its floor shadow. Products and all text remain separate HTML elements.
 
-The backdrop and product stage use the same percentage coordinates on desktop so that boxes remain centred on the pedestal at every screen width. On mobile the same background is cropped behind the stacked product scene. Product images always use `object-fit: contain`; their originals, dimensions, automatic 5-second schedule and 1.2-second transitions are unchanged. Reduced motion and inactive-tab behaviour remain supported. No captions or manual controls are added.
+The desktop product stage uses a fixed contact plane within the pedestal's top surface. On mobile the existing background is reframed to centre the pedestal under the products, and their bottom anchor is aligned with the tabletop. Product images always use `object-fit: contain`; their source aspect ratios, automatic five-second schedule and 1.2-second opacity transitions are preserved. There is no product translation, scaling or bobbing during a fade. Reduced motion and inactive-tab behaviour remain supported. No visible captions or manual controls are added. Run `python tools/check_hero.py http://127.0.0.1:8765` against a local static server to verify responsive sizing, six-frame playback, fixed copy, stable transforms and accessibility fallbacks.
 
 The new master is `assets/media/hero-products/corrugated-wave-background-master.png`; the built-in image-generation mode and exact prompt are recorded in `tools/corrugated-wave-background-notes.txt`. It was generated by editing only the previous navy background region. The original `reference-hero-background-*` assets, earlier studio images and SVGs are preserved. The navbar, hero wording, CTA markup, six product cutouts and other sections were preserved. Update both `tools/templates/home-hero.html` and `index.html` for local hero markup changes; avoid running the full-site generator over independent direct HTML edits.
 
@@ -184,3 +220,9 @@ The mobile header uses a larger logo and a 44px menu control across all pages. `
 At 320–768px, product catalogue cards, manufacturing cards, homepage solution photographs and Farm produce cards use two columns with proportional images and complete text. Product category buttons remain a single horizontally scrollable row with 44px touch targets. Illustrated packaging uses `contain`; factory photographs use `cover`. The grid images in `index.html`, `products.html` and `capabilities.html` declare half-width mobile `sizes` hints to avoid fetching unnecessarily large source files on phones. The desktop hints are retained.
 
 `mobile-responsive.css` also provides consistent reading sizes, 16px form fields with 48px control heights, space for the Contact form's icons, and a natural aspect ratio for the About inset photograph. Text-heavy sections and forms remain stacked where needed. Farm card actions align at the bottom, and the Quality marks keep their automatic rightward loop while showing two marks across on phones. `footer.css` keeps the mobile directory readable with 44px links. All changes are inside the 768px breakpoint; desktop layouts and original assets are unchanged.
+
+### Verified company map
+
+The Contact map uses the Google-provided business embed for **Techno Industries Ltd**, the listing for Techno Printpack. Verified on 30 November 2026: its website, telephone and 227/1 Ghanarathana Mawatha address match the company's official details. The pin is `6.7114041, 80.0157174`; the Google listing CID is `13770057750204548157`. This replaces the former address search that resolved to the Raigama area.
+
+`assets/data/company-profile.json` stores the verified listing URL, embed and coordinate-based directions URL under `contact.map`. The Contact authoring template reads those values through `tools/simple_enquiries.py`. To apply only a future verified map correction without rebuilding Contact or Enquiry content, run `python tools/sync_company_location.py`. Written contact/footer addresses remain the official published address.

@@ -1,7 +1,7 @@
-"""Verify the automatic image-only hero (run a local static server on port 5173)."""
+"""Verify the automatic image-only hero (run a local static server on port 8765)."""
 import sys
 from playwright.sync_api import sync_playwright
-url=(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:5173').rstrip('/')+'/index.html'
+url=(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8765').rstrip('/')+'/index.html'
 with sync_playwright() as p:
  browser=p.chromium.launch()
  errors=[]
@@ -16,6 +16,7 @@ with sync_playwright() as p:
   assert page.locator('.banner-product').evaluate_all('(imgs)=>imgs.every(i=>getComputedStyle(i).objectFit==="contain")')
   dimensions=page.locator('.banner-product').evaluate_all('(imgs)=>imgs.map(i=>[i.offsetLeft,i.offsetTop,i.offsetWidth,i.offsetHeight].join(","))')
   assert len(set(dimensions))==1,(width,dimensions)
+  assert page.locator('.banner-product').first.evaluate('(e)=>getComputedStyle(e).transitionDuration')=='0s',width
  print('PASS: seven responsive widths, contain, identical image dimensions and no carousel controls.')
  page.set_viewport_size({'width':1440,'height':1000});page.emulate_media(reduced_motion='no-preference');page.goto(url)
  page.evaluate('''()=>{
@@ -30,7 +31,8 @@ with sync_playwright() as p:
  def stable_content():
   return page.locator('.banner-copy').evaluate('(e)=>({html:e.innerHTML,rect:[e.offsetLeft,e.offsetTop,e.offsetWidth,e.offsetHeight]})')
  fixed=stable_content()
- assert page.locator('.banner-product').first.evaluate('(e)=>getComputedStyle(e).transitionDuration')=='1.2s, 5s'
+ assert page.locator('.banner-product').first.evaluate('(e)=>getComputedStyle(e).transitionDuration')=='1.2s'
+ transforms=page.locator('.banner-product').evaluate_all('(imgs)=>imgs.map(i=>getComputedStyle(i).transform)')
  page.wait_for_function('carouselEvents.length>=1',timeout=8000)
  page.wait_for_timeout(550)
  opacities=page.locator('.banner-product').evaluate_all('(imgs)=>imgs.map(i=>Number(getComputedStyle(i).opacity))')
@@ -41,8 +43,9 @@ with sync_playwright() as p:
  gaps=[events[i]['time']-events[i-1]['time'] for i in range(1,6)]
  assert all(abs(gap-5000)<200 for gap in gaps),gaps
  assert stable_content()==fixed
+ assert page.locator('.banner-product').evaluate_all('(imgs)=>imgs.map(i=>getComputedStyle(i).transform)')==transforms
  print('PASS: all six images loop in order, 5-second cadence, 1.2-second overlapping fades, fixed hero copy/CTA layout.')
- # Simulate a visibility change, including freezing the current CSS fade and zoom.
+ # Simulate a visibility change, including freezing the current CSS fade.
  page.evaluate('''()=>{window.testHidden=true;Object.defineProperty(document,'hidden',{configurable:true,get:()=>window.testHidden});document.dispatchEvent(new Event('visibilitychange'));}''')
  page.wait_for_timeout(100)
  frozen=page.locator('.banner-product').evaluate_all('(imgs)=>imgs.map(i=>[i.className,getComputedStyle(i).opacity,getComputedStyle(i).transform])')
