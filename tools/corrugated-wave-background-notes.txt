@@ -1,0 +1,18 @@
+Mode: built-in image_gen.imagegen, precise-object-edit.
+Purpose: decorative corrugated material background, not company/facility photography.
+Edit target: assets/media/hero-products/reference-hero-background-master.png (preserved).
+Generated master: assets/media/hero-products/corrugated-wave-background-master.png (1837 x 856).
+Responsive WebP exports: corrugated-wave-background-1838.webp, -1200.webp, -800.webp.
+Exports use only proportional resizing and WebP compression (quality 86); no filters, compositing or product edits.
+Consumers: index.html and tools/templates/home-hero.html, banner-studio image only.
+The six live product images, HTML copy, CSS layout, navigation and JavaScript are retained.
+
+Exact generation prompt:
+Use case: precise-object-edit.
+Asset type: decorative BACKGROUND PLATE for an existing premium corrugated-packaging website hero, wide landscape aspect ratio 1838:856 (approximately 2.15:1).
+Edit target: the provided image is the CURRENT background plate. Change ONLY the dark navy curved background region into a highly realistic warm kraft corrugated-cardboard sculpture/texture. Preserve the composition and geometry of all other elements.
+Primary request: behind the EMPTY display pedestal, show large flowing S-shaped ribbons of thick corrugated kraft cardboard, viewed slightly from above. Their winding open channels recede into the upper-right distance. Fine, closely spaced vertical flutes and clearly visible rippled cross-section edges must look like real honey-brown corrugated packaging material, with natural paper fibres, physically credible thickness, warm upper-left studio highlights and soft shadows between the waves. This should resemble an elegant macro product photograph of undulating corrugated board, not smooth fabric, wood, metal or a flat graphic.
+Composition: confine the corrugated texture to EXACTLY the existing navy arc on the RIGHT side. Keep the same sweeping curved boundary from approximately x=51%,y=68% to x=80%,y=2% and continuing beyond the top-right edge. Add one fine restrained industrial-orange accent edge along the upper sweeping curve. Keep the left 46–48% pale white/light-grey EMPTY for live HTML copy. No texture, lines, objects or orange wash in that left reading area.
+Invariants: preserve the existing broad pale architectural curves on the left and bottom, preserve the EXACT size, location, camera perspective and shape of the EMPTY matte white/light-grey oval stone pedestal in the lower-right (approximately x=45.4% to95.1%, top y=64%, bottom y=89.5%). Preserve its fine realistic stone texture, oval top and natural contact shadow. The platform must remain EMPTY because six separate product images will rotate on top of it in the website. Do not add boxes.
+Lighting/mood: polished realistic studio photography, tactile kraft material, subtle depth, clean white floor, warm orange-brown board against cool neutral white architectural surfaces, premium industrial corporate presentation.
+Avoid: ALL text, logos, navigation, buttons, people, icons, UI, packaging boxes, cartons or other products, watermark, navy fill, oversaturated orange, glitter, extra pedestals, changes to the left negative space, changes to the platform geometry. Output only the clean background image, not a website mockup.
