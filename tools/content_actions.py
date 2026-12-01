@@ -92,7 +92,7 @@ def refine_actions(page, content):
             if arrow.parent is not None and arrow.get_text(strip=True) in ('↗','→','⟶','➜'):
                 arrow.decompose()
         if 'banner-button' in link.get('class',[]):
-            for arrow in link.select('svg'):
+            for arrow in link.select('svg:not(.banner-button-icon)'):
                 arrow.decompose()
         for text in list(link.find_all(string=True,recursive=False)):
             cleaned=re.sub(r'\s*[↗→⟶➜]\s*$','',str(text))

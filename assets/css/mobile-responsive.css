@@ -257,37 +257,37 @@ main iframe {
   body.page-index .packaging-banner .banner-actions {
     display: flex !important;
     flex-direction: column !important;
-    gap: 7px !important;
+    gap: 10px !important;
     width: 100% !important;
     margin: 0 0 4px !important;
   }
 
   body.page-index .packaging-banner .banner-button {
     width: 100% !important;
-    min-height: 38px !important;
-    padding: 9px 14px !important;
-    border-radius: 10px !important;
-    font-size: 12px !important;
+    min-height: 48px !important;
+    padding: 13px 18px !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
     font-weight: 700 !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 8px !important;
+    gap: 10px !important;
     box-shadow: none !important;
     text-decoration: none !important;
     transition: background 0.2s, border-color 0.2s, color 0.2s !important;
   }
 
   body.page-index .packaging-banner .banner-button-primary {
-    background: #d85b11 !important;
-    border: 1px solid #d85b11 !important;
-    color: #ffffff !important;
+    background: #d98a1f !important;
+    border: 1px solid #d98a1f !important;
+    color: #0f2a43 !important;
   }
 
   body.page-index .packaging-banner .banner-button-primary:hover,
   body.page-index .packaging-banner .banner-button-primary:active {
-    background: #c04e0a !important;
-    border-color: #c04e0a !important;
+    background: #cf841d !important;
+    border-color: #cf841d !important;
   }
 
   body.page-index .packaging-banner .banner-button-secondary {
@@ -300,12 +300,6 @@ main iframe {
   body.page-index .packaging-banner .banner-button-secondary:active {
     background: #f0f4f8 !important;
     border-color: #0c233c !important;
-  }
-
-  body.page-index .packaging-banner .banner-btn-arrow {
-    font-size: 13px !important;
-    line-height: 1 !important;
-    display: inline-block !important;
   }
 
   body.page-index .packaging-banner .banner-assurance {

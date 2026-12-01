@@ -9,10 +9,11 @@ body.page-index .packaging-banner .banner-layout{display:grid;grid-template-colu
 .packaging-banner h1 .banner-highlight{color:#d85b11;display:block}
 .packaging-banner h1 .banner-subtext{color:#0f2a43;display:block}
 .packaging-banner .banner-description{font:400 15px/1.85 var(--body);color:#4a5d6c;margin:0 0 29px;max-width:460px}
-.packaging-banner .banner-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.packaging-banner .banner-button{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;font:700 12px/1.5 var(--body);padding:14px 20px;min-height:49px;border:1px solid transparent;border-radius:2px;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
-.packaging-banner .banner-btn-arrow{font-size:16px;line-height:1}
-.packaging-banner .banner-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
+.packaging-banner .banner-actions{display:grid;grid-template-columns:1.12fr 1fr;gap:12px;align-items:stretch;max-width:500px}
+.packaging-banner .banner-button{display:inline-flex;align-items:center;justify-content:center;gap:11px;font:700 14px/1.5 var(--body);padding:15px 20px;min-height:54px;min-width:0;border:1px solid transparent;border-radius:8px;text-decoration:none;transition:background .2s,color .2s,border-color .2s,box-shadow .2s,transform .2s;white-space:nowrap}
+.packaging-banner .banner-button .banner-button-icon{display:block;width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.packaging-banner .banner-button:focus-visible{outline:3px solid #0f2a43;outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.packaging-banner .banner-button:hover{transform:translateY(-1px);box-shadow:0 5px 14px #0f2a4310}.packaging-banner .banner-button:active{transform:translateY(0);box-shadow:none}}
 .packaging-banner .banner-button-primary{background:#0f2a43;color:#fff;border-color:#0f2a43}
 .packaging-banner .banner-button-primary:hover{background:#234c6d;border-color:#234c6d}
 .packaging-banner .banner-button-secondary{color:#173b56;background:transparent;border-color:#b8c4cd}
@@ -38,14 +39,17 @@ body.page-index .packaging-highlights>.container{display:grid;grid-template-colu
 .packaging-highlights a>span>span{display:block;font:400 10px/1.7 var(--body);color:#5a7182;margin-top:4px}
 .packaging-highlights a:hover strong{color:#9d6112}
 @media(min-width:1650px){body.page-index .packaging-banner .banner-layout{min-height:620px;padding-top:62px;padding-bottom:62px}}
-@media(max-width:1100px){body.page-index .packaging-banner .banner-layout{gap:30px;min-height:530px;padding-top:42px;padding-bottom:42px}.packaging-banner h1{font-size:clamp(35px,4.2vw,45px)}.packaging-banner .banner-description{font-size:14px}.packaging-banner .banner-button{font-size:11px;padding:12px 15px;gap:15px}.packaging-highlights a{gap:11px;padding:0 16px}.packaging-highlights strong{font-size:11px}.packaging-highlights a>svg{width:25px;flex-basis:25px}.packaging-highlights a>span>span{font-size:9px}}
+@media(max-width:1100px){body.page-index .packaging-banner .banner-layout{gap:30px;min-height:530px;padding-top:42px;padding-bottom:42px}.packaging-banner h1{font-size:clamp(35px,4.2vw,45px)}.packaging-banner .banner-description{font-size:14px}.packaging-banner .banner-button{font-size:13px;padding:14px 18px;gap:10px}.packaging-highlights a{gap:11px;padding:0 16px}.packaging-highlights strong{font-size:11px}.packaging-highlights a>svg{width:25px;flex-basis:25px}.packaging-highlights a>span>span{font-size:9px}}
 @media(max-width:760px){body.page-index .packaging-banner .banner-layout{grid-template-columns:1fr;gap:32px;min-height:0;padding-top:42px;padding-bottom:35px}.packaging-banner .banner-copy{max-width:590px}.packaging-banner .banner-eyebrow{font-size:10px;margin-bottom:20px}.packaging-banner h1{font-size:clamp(36px,6.4vw,45px);max-width:580px;margin-bottom:21px;line-height:1.15}.packaging-banner .banner-description{font-size:14px;max-width:530px;margin-bottom:25px}.packaging-banner .banner-assurance{margin-top:23px}.packaging-banner .banner-showcase{width:100%;max-width:590px}.packaging-banner .banner-product-stage{aspect-ratio:1.55}.packaging-banner .banner-product{object-fit:contain}.packaging-highlights>.container{gap:22px 0}body.page-index .packaging-highlights>.container{grid-template-columns:1fr 1fr;padding-top:24px;padding-bottom:24px}.packaging-highlights a:nth-child(odd){border-left:0;padding-left:0}.packaging-highlights a:nth-child(even){padding-right:0}.packaging-highlights strong{font-size:12px}.packaging-highlights a>span>span{font-size:10px}.packaging-highlights a>svg{width:26px;flex-basis:26px}}
 @media(max-width:430px){body.page-index .packaging-banner .banner-layout{gap:28px;padding-top:34px;padding-bottom:28px}.packaging-banner h1{font-size:35px;letter-spacing:-.045em}.packaging-banner .banner-eyebrow{font-size:10px;gap:9px;letter-spacing:.08em}.packaging-banner .banner-eyebrow>span{width:20px;flex-basis:20px}.packaging-banner .banner-description{font-size:13px;line-height:1.8}.packaging-banner .banner-button{font-size:11px;padding:12px 14px;gap:13px;min-height:46px}.packaging-banner .banner-actions{gap:10px}.packaging-banner .banner-assurance{font-size:10px;gap:6px}.packaging-banner .banner-product-stage{aspect-ratio:4/3;margin:0 12px}.packaging-highlights a{align-items:flex-start;gap:10px}.packaging-highlights strong{font-size:11px}.packaging-highlights a>span>span{font-size:9px}.packaging-highlights a>svg{width:23px;flex-basis:23px}}
 @media(max-width:350px){.packaging-banner h1{font-size:32px}.packaging-banner .banner-actions{align-items:stretch;flex-direction:column}.packaging-banner .banner-button{justify-content:space-between}.packaging-highlights a{gap:8px;padding-right:10px}.packaging-highlights a:nth-child(even){padding-left:12px}.packaging-highlights a>svg{width:20px;flex-basis:20px}.packaging-highlights strong{font-size:10px}}
-@media(prefers-reduced-motion:reduce){.packaging-banner .banner-product,.packaging-banner .banner-button{transition:none}.packaging-banner .banner-product{transform:none}}
+@media(prefers-reduced-motion:reduce){.packaging-banner .banner-product,.packaging-banner .banner-button{transition:none}.packaging-banner .banner-product,.packaging-banner .banner-button:is(:hover,:active){transform:none}}
 
 @media(max-width:600px){.packaging-banner .banner-actions{display:grid;grid-template-columns:1fr;max-width:440px}.packaging-banner .banner-button{width:100%;min-height:48px;font-size:12px;padding:13px 18px}}
 
 /* Product display: six automatic images, with no manual navigation controls. */
 .packaging-banner .banner-showcase{position:relative}
 .packaging-banner .banner-product-stage{margin:0}
+
+/* Keep complete labels beside their icons on the narrow two-column hero. */
+@media(min-width:769px) and (max-width:1000px){.packaging-banner .banner-actions{grid-template-columns:1fr;max-width:280px;gap:10px}}
